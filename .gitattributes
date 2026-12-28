@@ -1,0 +1,3 @@
+# 줄 끝 LF(훅 sh 스크립트가 CRLF 면 깨짐). 화면 자료 JSON 은 diff 를 안 보여 줌(크고 한 줄).
+* text=auto eol=lf
+data/web/*.json -diff

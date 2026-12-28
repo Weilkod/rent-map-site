@@ -1,0 +1,5 @@
+#!/bin/sh
+# 공개 레포(rent-map-site) 커밋 전 검사 — 키 값·키 꼴·허용 밖 파일을 막음(값은 출력하지 않음).
+# 끄지 말 것 — --no-verify 금지. 켜기(레포 로컬 설정만): git config core.hooksPath .githooks
+# 이 파일과 check-site.mjs·check-secrets.mjs 는 비공개 코드 레포의 site/ 와 scripts/check-secrets.mjs 에서 복사돼 옴(여기서 고치지 말 것).
+exec node .githooks/check-site.mjs --staged
