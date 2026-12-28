@@ -91,7 +91,8 @@ function localConfigSecrets(root = '.') {
   return m ? secretList({ 'web/config.local.js naverClientId': m[1] }, 6) : [];
 }
 
-const git = (args, opts = {}) => execFileSync('git', args, { maxBuffer: 256 * 1024 * 1024, windowsHide: true, ...opts });
+// stderr 는 늘 파이프로 받음(부모 화면·로그로 새지 않게)
+const git = (args, opts = {}) => execFileSync('git', args, { stdio: ['ignore', 'pipe', 'pipe'], maxBuffer: 256 * 1024 * 1024, windowsHide: true, ...opts });
 
 export function run(mode = '--staged', { warn = m => console.error(m) } = {}) {
   const secrets = [...dopplerSecrets(warn), ...localConfigSecrets()];
