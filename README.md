@@ -7,4 +7,4 @@
   수집·좌표 코드와 원본 자료는 비공개 코드 레포에 있고, 새벽 갱신이 끝나면 거기서 이 레포로 자동으로 올립니다(손으로 고치지 마세요 — 다음 올리기 때 덮어씀).
 - 지도는 네이버 지도(웹 지도용 공개 Client ID). NCP 콘솔 Web 서비스 URL 에 `https://weilkod.github.io` 가 등록돼 있어야 뜹니다. 지도가 안 떠도 필터·구/동 바로가기·목록은 됩니다.
 - 화면 자료 파일은 달마다 한 파일(`data/web/m_YYYYMM.json`)을 덮어쓰고, `meta.json` 의 실행 ID 로 캐시를 깹니다.
-- 커밋 전 훅(`.githooks/pre-commit`)이 키 꼴·도플러 키 값·허용 밖 파일을 막습니다. 처음 받으면 `git config core.hooksPath .githooks`.
+- 커밋 전 훅(`.githooks/pre-commit`)이 키 꼴·도플러 키 값·허용 밖 파일을 막습니다. 처음 받으면 `git config core.hooksPath .githooks`. 자동 올리기는 도플러 값 대조를 못 하면 커밋하지 않습니다.
